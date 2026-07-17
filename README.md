@@ -16,9 +16,21 @@ the input.
 [![License](https://img.shields.io/badge/License-BSD_3--Clause-blue.svg)](#license)
 [![uv](https://img.shields.io/badge/managed%20by-uv-de5fe9.svg)](https://docs.astral.sh/uv/)
 
- ![Input 1](./static/first_example.png)
- ![Input 2](./static/second_example.png)
- ![Input 3](./static/third_example.png)
+ <div align="center">
+  <img
+    src="./static/monarch_comparison.png"
+    alt="Monarch qualitative comparison"
+    width="100%"
+  />
+  <p><em>Monarch — compressed input vs JCAR-Net output.</em></p>
+
+  <img
+    src="./static/womanhat_comparison.png"
+    alt="Womanhat qualitative comparison"
+    width="70%"
+  />
+  <p><em>Womanhat — compressed input vs JCAR-Net output.</em></p>
+</div>
 
 </div>
 
@@ -308,6 +320,18 @@ Reading the table:
 
 The same ordering holds at QF = 5 and QF = 20 (chroma swings of ~0.5 dB
 between L2 and L3 throughout).
+
+### Other comparisons
+
+From left to right: QF10, JCAR-net output, GT.
+
+<div align="center">
+
+ ![Input 1](./static/first_example.png)
+ ![Input 2](./static/second_example.png)
+ ![Input 3](./static/third_example.png)
+
+</div>
 
 ---
 
