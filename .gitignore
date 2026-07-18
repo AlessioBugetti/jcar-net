@@ -6,3 +6,5 @@ wheels/
 *.egg-info
 .venv/
 data/
+testsets/LIVE1_color/*
+!testsets/LIVE1_color/.gitkeep
