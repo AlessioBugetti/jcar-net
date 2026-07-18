@@ -1,7 +1,8 @@
 [project]
-name = "codec"
+name = "jcar-net"
 version = "0.1.0"
-description = "Add your description here"
+authors = [{ name = "Alessio Bugetti", email = "alessiobugetti@gmail.com" }]
+description = "JCAR-Net: A Lightweight Network for JPEG Compression Artifact Removal across the Full Quality-Factor Range"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
