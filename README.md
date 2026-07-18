@@ -211,6 +211,8 @@ uv run eval_iqa.py \
   --qfs 5,10,20
 ```
 
+⚠️ **Note on Test Data:** Before running the evaluation script, you need to download the original **LIVE1 dataset (color version)** BMP images and place them inside the `testsets/LIVE1_color` directory.
+
 For each requested QF the script JPEG-compresses every reference image
 on-the-fly and computes, on the model output:
 
