@@ -8,3 +8,10 @@ wheels/
 data/
 testsets/LIVE1_color/*
 !testsets/LIVE1_color/.gitkeep
+
+# checkpoints and exported models
+*.pt
+*.pth
+checkpoints/
+*.onnx
+*.engine

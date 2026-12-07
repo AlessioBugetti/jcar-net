@@ -99,7 +99,6 @@ def main():
 
     device = "cuda"
     Path(args.save_dir).mkdir(parents=True, exist_ok=True)
-    torch.backends.cudnn.benchmark = True
 
     # Dataset
     train_ds = JPEGPairDataset(

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use JCAR-Net in your research, please cite it as below."
+title: "JCAR-Net: A Lightweight Network for JPEG Compression Artifact Removal across the Full Quality-Factor Range"
+type: software
+authors:
+  - family-names: Bugetti
+    given-names: Alessio
+repository-code: "https://github.com/AlessioBugetti/jcar-net"
+license: MIT
+version: 0.1.0
+date-released: 2026-12-07
+keywords:
+  - JPEG artifact removal
+  - image restoration
+  - NAFNet
+  - deep learning

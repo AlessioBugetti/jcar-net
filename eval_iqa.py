@@ -74,9 +74,14 @@ def main():
     p.add_argument("--test_dir", default="testsets/LIVE1_color")
     p.add_argument("--width", type=int, default=32)
     p.add_argument("--qfs", default="5,10,20")
+    p.add_argument(
+        "--device",
+        default="cuda" if torch.cuda.is_available() else "cpu",
+        help="cuda or cpu (default: auto).",
+    )
     args = p.parse_args()
 
-    device = "cuda"
+    device = args.device
 
     model = NAFNetTiny(width=args.width).to(device).eval()
     ck = torch.load(args.checkpoint, map_location=device)

@@ -16,7 +16,7 @@ def restore(model, in_path, out_path, device):
     img = np.array(Image.open(in_path).convert("RGB"))
     t = torch.from_numpy(img).permute(2, 0, 1).float().div(255).unsqueeze(0).to(device)
     pred = model(t).clamp(0, 1)
-    arr = (pred.squeeze(0).permute(1, 2, 0).cpu().numpy() * 255).astype(np.uint8)
+    arr = (pred.squeeze(0).permute(1, 2, 0).cpu().numpy() * 255).round().astype(np.uint8)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     Image.fromarray(arr).save(out_path)
 
